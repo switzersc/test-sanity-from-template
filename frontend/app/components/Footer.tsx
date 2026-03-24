@@ -14,7 +14,7 @@ export const Footer = () => {
               </span>
             </div>
             <p className="text-sm text-gray-400 leading-relaxed">
-              Sanity · Next.js · Cloudflare Workers. The stack that runs at the edge.
+              Little change here! Teehee!
             </p>
           </div>
 
